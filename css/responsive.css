@@ -1,0 +1,84 @@
+:root {
+  --max-width: 1280px;
+}
+
+@media (max-width: 980px) {
+  .site-nav {
+    position: absolute;
+    top: 100%;
+    left: 1.2rem;
+    right: 1.2rem;
+    flex-direction: column;
+    background: rgba(8,8,8,0.95);
+    padding: 1rem;
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    display: none;
+  }
+
+  .site-nav.open {
+    display: flex;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card-grid,
+  .feature-grid,
+  .inspiration-grid,
+  .gallery-grid,
+  .stats-banner,
+  .timeline {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  section {
+    padding: 5rem 1rem;
+  }
+
+  .site-header {
+    padding: 1rem 1rem;
+  }
+
+  .hero-content {
+    padding: 8rem 0 3rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .card-grid,
+  .feature-grid,
+  .inspiration-grid,
+  .gallery-grid,
+  .stats-banner,
+  .timeline {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .compare-image {
+    height: 360px;
+  }
+
+  .site-footer {
+    padding: 2rem 1rem;
+  }
+}
